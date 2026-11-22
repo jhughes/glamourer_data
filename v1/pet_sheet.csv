@@ -1,6 +1,6 @@
 # This file is generated; do not edit manually.
 # cache: a93275f Cache version 2026-11-18-c1-rev242
-# wiki pets fetched: 2026-11-19T22:41:53Z
+# wiki pets fetched: 2026-11-22T21:07:29Z
 # dogs paired from the cache because the wiki lacks them: 24
 item_id,npc_ids,npc_models
 # Kitten (Grey and black)
@@ -615,8 +615,8 @@ item_id,npc_ids,npc_models
 34573,16468,62031
 # Orion (Orion)
 34646,16631|16763,62671
-# Orion (Orion (robed))
-34648,16632|16764,62668|62669
+# Orion (Xari)
+34649,16633|16765,62619
 # Orion (Archie)
 34650,16634|16766,62570|62571
 # Orion (Chubbles)

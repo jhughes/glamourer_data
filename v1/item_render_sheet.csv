@@ -1,5 +1,5 @@
 # This file is generated; do not edit manually.
-# cache: 7cbf9db Cache version 2026-12-09-rev243
+# cache: d0ca982 Cache version 2026-12-16-c1-rev243
 id,zoom2d,xOffset2d,yOffset2d,resizeX,resizeY,resizeZ,boughtTemplateId,boughtId,variants
 0,1780,-4,12,,,,,,
 1,1164,-3,2,,,,,,
@@ -19416,3 +19416,15 @@ id,zoom2d,xOffset2d,yOffset2d,resizeX,resizeY,resizeZ,boughtTemplateId,boughtId,
 35074,680,1,5,,,,,,
 35075,680,1,5,,,,,,
 35076,1020,-1,11,,,,,,
+35077,824,,-13,,,,,,
+35078,824,,-13,,,,,,
+35079,824,,-13,,,,,,
+35080,1040,1,7,,,,,,
+35081,1438,3,-15,,,,,,
+35082,650,-2,,,,,,,
+35084,822,-5,1,,,,,,
+35086,822,-5,1,,,,,,
+35088,822,-5,1,,,,,,
+35090,822,-5,1,,,,,,
+35092,1283,,3,,,,,,
+35094,1217,1,1,,,,,,

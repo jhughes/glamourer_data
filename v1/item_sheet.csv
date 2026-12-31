@@ -1,6 +1,6 @@
 # This file is generated; do not edit manually.
 # cache: d0ca982 Cache version 2026-12-16-c1-rev243
-# wiki items fetched: 2026-12-30T10:57:11Z
+# wiki items fetched: 2026-12-31T11:16:40Z
 id,release_date,removal_date,quest,category,male_model0,male_model1,male_model2,female_model0,female_model1,female_model2
 0,1053993600,2147483647,true,0,-1,-1,-1,-1,-1,-1
 1,1053993600,2147483647,true,0,-1,-1,-1,-1,-1,-1
@@ -14711,7 +14711,7 @@ id,release_date,removal_date,quest,category,male_model0,male_model1,male_model2,
 31363,1763510400,2147483647,false,0,-1,-1,-1,-1,-1,-1
 31365,1763510400,2147483647,false,0,-1,-1,-1,-1,-1,-1
 31367,1763510400,2147483647,false,0,-1,-1,-1,-1,-1,-1
-31369,0,2147483647,false,0,59210,-1,-1,-1,-1,-1
+31369,1763510400,2147483647,false,0,59210,-1,-1,-1,-1,-1
 31371,1763510400,2147483647,false,0,59210,-1,-1,-1,-1,-1
 31373,1763510400,2147483647,false,0,59211,-1,-1,-1,-1,-1
 31375,1763510400,2147483647,false,0,-1,-1,-1,-1,-1,-1
